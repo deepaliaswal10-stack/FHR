@@ -1,0 +1,6 @@
+{
+  "name": "Fetal Health Monitoring System",
+  "description": "An Intelligent Framework for Early Stage Fetal Health Monitoring Through Cardiotocography Using Machine Learning featuring all 9 architectural layers, real-time CTG prediction, security management, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
